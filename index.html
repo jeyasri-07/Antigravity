@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEYASRI S — Student &amp; Front-End Developer | Burgundy Luxe Portfolio</title>
+  <meta name="description" content="Personal portfolio of Jeyasri S — B.Tech. Computer Science and Business Systems student at Thiagarajar College of Engineering, Front-End &amp; Full-Stack Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" aria-label="Jeyasri Home">
+        <span class="brand-monogram">J</span>
+        <span class="brand-text">JEYASRI<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="JEYASRI_S_Resume.pdf" download="JEYASRI_S_Resume.pdf" class="nav-resume-btn">
+          <span>Resume</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Responsive Mobile Menu Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link">01. About</a>
+        <a href="#skills" class="mobile-nav-link">02. Skills</a>
+        <a href="#experience" class="mobile-nav-link">03. Experience</a>
+        <a href="#projects" class="mobile-nav-link">04. Projects</a>
+        <a href="#education" class="mobile-nav-link">05. Education</a>
+        <a href="#credentials" class="mobile-nav-link">06. Credentials</a>
+        <a href="#contact" class="mobile-nav-link">07. Contact</a>
+        <a href="JEYASRI_S_Resume.pdf" download="JEYASRI_S_Resume.pdf" class="mobile-resume-link">Download Resume (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <!-- Subtle Floating Decorative Elements -->
+      <div class="hero-decor" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="floating-diamond d-1"></div>
+        <div class="floating-diamond d-2"></div>
+        <div class="floating-diamond d-3"></div>
+        <div class="floating-ring r-1"></div>
+        <div class="floating-ring r-2"></div>
+        <div class="editorial-vertical-rule left-rule"></div>
+        <div class="editorial-vertical-rule right-rule"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="gold-line"></span>
+            <span class="eyebrow-text">EDITORIAL PORTFOLIO &bull; MADURAI, TAMIL NADU</span>
+          </div>
+
+          <h1 class="hero-title">JEYASRI</h1>
+          <p class="hero-fullname">Jeyasri S &mdash; B.Tech. Computer Science and Business Systems</p>
+
+          <div class="hero-subtitle-wrap">
+            <span class="gold-line short"></span>
+            <p class="hero-subtitle">STUDENT | FRONT-END DEVELOPER</p>
+          </div>
+
+          <p class="hero-intro">
+            Computer Science and Business Systems undergraduate at Thiagarajar College of Engineering, crafting refined web interfaces, full-stack portals, and intelligent AI &amp; IoT solutions with precision, warmth, and modern engineering discipline.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-gold">
+              <span>EXPLORE MY PORTFOLIO</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-gold">
+              <span>CONTACT ME</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="meta-item">
+              <span class="meta-label">INSTITUTION</span>
+              <span class="meta-value">Thiagarajar College of Engineering</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">CLASS OF</span>
+              <span class="meta-value">2024 &ndash; 2028</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">CGPA</span>
+              <span class="meta-value">7.65</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-col reveal delay-1">
+          <div class="portrait-frame-outer">
+            <div class="portrait-corner tl"></div>
+            <div class="portrait-corner tr"></div>
+            <div class="portrait-corner bl"></div>
+            <div class="portrait-corner br"></div>
+            <div class="portrait-frame-inner">
+              <img src="assets/profile.jpg" alt="Portrait of Jeyasri S" class="portrait-img" />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+            </div>
+            <div class="portrait-caption">
+              <span class="caption-kicker">FEATURED PROFILE</span>
+              <span class="caption-name">Jeyasri S &bull; CSBS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Section">
+        <span>SCROLL</span>
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION (Warm Ivory) -->
+    <section class="section section-ivory" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">01 / PROFILE &amp; VISION</div>
+          <h2 class="section-title">About Me</h2>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <div class="about-editorial-grid">
+          <div class="about-narrative reveal">
+            <p class="about-lead">
+              <span class="drop-cap">I</span> am <strong>Jeyasri S</strong>, an undergraduate pursuing <strong>B.Tech. in Computer Science and Business Systems</strong> at <em>Thiagarajar College of Engineering, Madurai</em> (2024&ndash;2028). Bridging thoughtful front-end aesthetics with structured full-stack engineering, I build digital systems that feel effortless to use and purposeful in impact.
+            </p>
+            <p class="about-body">
+              From developing responsive web applications and PHP/MySQL family and school portals during industry internships at <strong>Marlion Technologies</strong> and <strong>Ayantrix Solutions</strong>, to architecting AI-driven floor-plan tools, privacy-aware ESP32/RFID presence systems, and hackathon railway prediction platforms, I thrive where clean design meets real-world problem solving.
+            </p>
+
+            <div class="interests-block">
+              <h3 class="interests-heading">Areas of Interest</h3>
+              <div class="interests-pills">
+                <span class="interest-pill">Web Development</span>
+                <span class="interest-pill">Full-Stack Development</span>
+                <span class="interest-pill">Artificial Intelligence</span>
+                <span class="interest-pill">Internet of Things (IoT)</span>
+                <span class="interest-pill">Data Analytics</span>
+                <span class="interest-pill">Entrepreneurship</span>
+                <span class="interest-pill">Team Management</span>
+                <span class="interest-pill">Event Coordination</span>
+                <span class="interest-pill">Hackathons &amp; Innovation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cards-grid reveal delay-1">
+            <article class="info-card">
+              <span class="info-card-label">DEGREE</span>
+              <h3 class="info-card-value">B.Tech. CSBS</h3>
+              <p class="info-card-sub">Computer Science &amp; Business Systems</p>
+            </article>
+            <article class="info-card">
+              <span class="info-card-label">COLLEGE</span>
+              <h3 class="info-card-value">TCE, Madurai</h3>
+              <p class="info-card-sub">Thiagarajar College of Engineering</p>
+            </article>
+            <article class="info-card">
+              <span class="info-card-label">ACADEMIC STANDING</span>
+              <h3 class="info-card-value">7.65 CGPA</h3>
+              <p class="info-card-sub">Batch of 2024 &ndash; 2028</p>
+            </article>
+            <article class="info-card">
+              <span class="info-card-label">LOCATION</span>
+              <h3 class="info-card-value">Madurai</h3>
+              <p class="info-card-sub">Tamil Nadu, India</p>
+            </article>
+            <article class="info-card">
+              <span class="info-card-label">INTERNSHIPS</span>
+              <h3 class="info-card-value">2 Roles</h3>
+              <p class="info-card-sub">Marlion Tech &amp; Ayantrix Solutions</p>
+            </article>
+            <article class="info-card">
+              <span class="info-card-label">LANGUAGES &amp; STACK</span>
+              <h3 class="info-card-value">Full-Stack &amp; IoT</h3>
+              <p class="info-card-sub">HTML, CSS, JS, PHP, MySQL, Python, ESP32</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION (Soft Beige with alternating Burgundy & Ivory Skill Cards) -->
+    <section class="section section-beige" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">02 / TECHNICAL &amp; CREATIVE SUITE</div>
+          <h2 class="section-title">Skills &amp; Craft</h2>
+          <p class="section-lead">A curated blend of core programming, web engineering, database systems, hardware IoT, and creative leadership.</p>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Burgundy -->
+          <article class="skill-card skill-card-burgundy reveal">
+            <div class="skill-card-top">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <span class="skill-card-num">01</span>
+            </div>
+            <h3 class="skill-card-title">Programming Languages</h3>
+            <p class="skill-card-desc">Structured problem-solving, algorithmic thinking, and object-oriented &amp; scripting foundations.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Ivory -->
+          <article class="skill-card skill-card-ivory reveal delay-1">
+            <div class="skill-card-top">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <span class="skill-card-num">02</span>
+            </div>
+            <h3 class="skill-card-title">Web Development</h3>
+            <p class="skill-card-desc">Responsive editorial layouts, interactive front-end engineering, and dynamic server-side portals.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">PHP</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Burgundy -->
+          <article class="skill-card skill-card-burgundy reveal delay-2">
+            <div class="skill-card-top">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </div>
+              <span class="skill-card-num">03</span>
+            </div>
+            <h3 class="skill-card-title">Database &amp; Developer Tools</h3>
+            <p class="skill-card-desc">Relational data modeling, local server stacks, and streamlined version-controlled workflows.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">XAMPP</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Ivory -->
+          <article class="skill-card skill-card-ivory reveal">
+            <div class="skill-card-top">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <line x1="9" y1="1" x2="9" y2="4" />
+                  <line x1="15" y1="1" x2="15" y2="4" />
+                  <line x1="9" y1="20" x2="9" y2="23" />
+                  <line x1="15" y1="20" x2="15" y2="23" />
+                  <line x1="20" y1="9" x2="23" y2="9" />
+                  <line x1="20" y1="14" x2="23" y2="14" />
+                  <line x1="1" y1="9" x2="4" y2="9" />
+                  <line x1="1" y1="14" x2="4" y2="14" />
+                </svg>
+              </div>
+              <span class="skill-card-num">04</span>
+            </div>
+            <h3 class="skill-card-title">Internet of Things (IoT)</h3>
+            <p class="skill-card-desc">Hardware-software integration, checkpoint sensing, and lightweight telemetry messaging.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">ESP32</span>
+              <span class="skill-tag">Sensors</span>
+              <span class="skill-tag">MQTT</span>
+              <span class="skill-tag">RFID Integration</span>
+            </div>
+          </article>
+
+          <!-- Card 5: Burgundy (Full-width or paired creative card) -->
+          <article class="skill-card skill-card-burgundy skill-card-wide reveal delay-1">
+            <div class="skill-card-top">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                  <path d="M2 2l7.586 7.586" />
+                  <circle cx="11" cy="11" r="2" />
+                </svg>
+              </div>
+              <span class="skill-card-num">05</span>
+            </div>
+            <div class="skill-wide-content">
+              <div>
+                <h3 class="skill-card-title">Creative Design &amp; Leadership Skills</h3>
+                <p class="skill-card-desc">User experience aesthetics, SVG visualization, hackathon ideation, collaborative leadership, and campus event coordination.</p>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-tag">UI / UX Design</span>
+                <span class="skill-tag">SVG Visualization</span>
+                <span class="skill-tag">Data Analytics</span>
+                <span class="skill-tag">Team Management</span>
+                <span class="skill-tag">Event Coordination</span>
+                <span class="skill-tag">Entrepreneurship</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION (Warm Ivory) -->
+    <section class="section section-ivory" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">03 / INDUSTRY EXPERIENCE</div>
+          <h2 class="section-title">Professional Experience</h2>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <div class="experience-grid">
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <span class="exp-period">JUNE 2025 &bull; MADURAI</span>
+                <h3 class="exp-company">Marlion Technologies</h3>
+                <p class="exp-role">Student Intern</p>
+              </div>
+              <span class="exp-badge">Front-End</span>
+            </div>
+            <div class="exp-divider"></div>
+            <p class="exp-detail"><strong>Focus:</strong> Front End Development &ndash; KidsConnect Portal</p>
+            <p class="exp-desc">Engineered clean, accessible front-end interfaces and interactive layouts for the KidsConnect student-parent portal.</p>
+          </article>
+
+          <article class="exp-card reveal delay-1">
+            <div class="exp-header">
+              <div>
+                <span class="exp-period">JUNE 2026 &bull; MADURAI</span>
+                <h3 class="exp-company">Ayantrix Solutions</h3>
+                <p class="exp-role">Student Intern</p>
+              </div>
+              <span class="exp-badge">Full-Stack</span>
+            </div>
+            <div class="exp-divider"></div>
+            <p class="exp-detail"><strong>Focus:</strong> Full Stack Development &ndash; OneLife</p>
+            <p class="exp-desc">Contributed end-to-end full-stack implementation for the OneLife digital family experience, connecting UI workflows with backend data.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION (Warm Ivory/Soft Beige contrast with Burgundy Project Cards) -->
+    <section class="section section-beige" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">04 / SELECTED WORKS</div>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-lead">Signature platforms, academic research builds, and hackathon innovations crafted with precision.</p>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (8)</button>
+          <button class="filter-btn" data-filter="featured" role="tab" aria-selected="false">Signature Highlights</button>
+          <button class="filter-btn" data-filter="academic" role="tab" aria-selected="false">Academic Projects</button>
+          <button class="filter-btn" data-filter="hackathon" role="tab" aria-selected="false">Hackathon</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Highlighted Project 1: Healthcare Supply Chain Intelligent System -->
+          <article class="project-card reveal" data-category="featured">
+            <div class="project-media">
+              <div class="project-placeholder art-healthcare" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="24" y="28" width="272" height="124" rx="10" stroke="#D6B477" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+                  <path d="M56 122 L106 86 L152 102 L204 58 L264 74" stroke="#D6B477" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="56" cy="122" r="5" fill="#D6B477"/>
+                  <circle cx="106" cy="86" r="5" fill="#F8F2EA"/>
+                  <circle cx="152" cy="102" r="5" fill="#D6B477"/>
+                  <circle cx="204" cy="58" r="6" fill="#F8F2EA" stroke="#D6B477" stroke-width="2"/>
+                  <circle cx="264" cy="74" r="5" fill="#D6B477"/>
+                  <path d="M160 44 V68 M148 56 H172" stroke="#B98B91" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <span class="placeholder-tag">SYSTEM PREVIEW &bull; HEALTHCARE AI</span>
+              </div>
+              <span class="project-ribbon">Signature Highlight</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Intelligent Logistics &amp; Analytics</span>
+              <h3 class="project-title">Healthcare Supply Chain Intelligent System</h3>
+              <p class="project-desc">Intelligent healthcare supply chain monitoring and forecasting concept designed for real-time medical inventory visibility, demand prediction, and resilient cold-chain distribution.</p>
+              <div class="project-stack">
+                <span>AI Analytics</span>
+                <span>Web UI</span>
+                <span>Supply Chain</span>
+                <span>Data Visualization</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Highlighted Project 2: Kidsphere -->
+          <article class="project-card reveal delay-1" data-category="featured">
+            <div class="project-media">
+              <div class="project-placeholder art-kidsphere" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="160" cy="90" r="52" stroke="#D6B477" stroke-width="1.6" stroke-opacity="0.7"/>
+                  <circle cx="160" cy="90" r="34" stroke="#B98B91" stroke-width="1.2" stroke-dasharray="3 4"/>
+                  <circle cx="108" cy="90" r="8" fill="#D6B477"/>
+                  <circle cx="212" cy="90" r="8" fill="#F8F2EA"/>
+                  <circle cx="160" cy="38" r="7" fill="#B98B91"/>
+                  <path d="M146 92 L156 102 L176 80" stroke="#D6B477" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="placeholder-tag">PORTAL PREVIEW &bull; KIDSPHERE</span>
+              </div>
+              <span class="project-ribbon">Signature Highlight</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Interactive Web Platform</span>
+              <h3 class="project-title">Kidsphere</h3>
+              <p class="project-desc">Engaging child-focused digital space combining intuitive visual storytelling, activity tracking, and family-friendly navigation built with responsive front-end craftsmanship.</p>
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>UI/UX</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Highlighted Project 3: Personal Portfolio Website -->
+          <article class="project-card reveal delay-2" data-category="featured">
+            <div class="project-media">
+              <div class="project-placeholder art-portfolio" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="44" y="24" width="232" height="132" rx="12" stroke="#D6B477" stroke-width="1.6"/>
+                  <line x1="44" y1="52" x2="276" y2="52" stroke="#D6B477" stroke-opacity="0.45"/>
+                  <circle cx="64" cy="38" r="3.5" fill="#D6B477"/>
+                  <circle cx="77" cy="38" r="3.5" fill="#B98B91"/>
+                  <circle cx="90" cy="38" r="3.5" fill="#F8F2EA"/>
+                  <rect x="66" y="72" width="110" height="12" rx="4" fill="#D6B477" fill-opacity="0.85"/>
+                  <rect x="66" y="94" width="84" height="7" rx="3.5" fill="#F8F2EA" fill-opacity="0.45"/>
+                  <rect x="66" y="109" width="96" height="7" rx="3.5" fill="#F8F2EA" fill-opacity="0.35"/>
+                  <rect x="204" y="68" width="52" height="66" rx="8" stroke="#D6B477" stroke-width="1.4" fill="#681C38"/>
+                </svg>
+                <span class="placeholder-tag">EDITORIAL UI &bull; BURGUNDY LUXE</span>
+              </div>
+              <span class="project-ribbon">Signature Highlight</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Personal Branding &amp; Front-End</span>
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">Luxury fashion-editorial single-page resume portfolio crafted in Burgundy Luxe palette with responsive grid architecture, scroll-reveal choreography, and bespoke typography.</p>
+              <div class="project-stack">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Editorial Design</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resume Project 1: AI Architect -->
+          <article class="project-card reveal" data-category="academic">
+            <div class="project-media">
+              <div class="project-placeholder art-architect" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="66" y="30" width="188" height="120" stroke="#D6B477" stroke-width="1.6"/>
+                  <line x1="146" y1="30" x2="146" y2="112" stroke="#D6B477" stroke-width="1.4"/>
+                  <line x1="66" y1="92" x2="146" y2="92" stroke="#B98B91" stroke-width="1.4"/>
+                  <line x1="146" y1="74" x2="254" y2="74" stroke="#D6B477" stroke-width="1.4"/>
+                  <path d="M188 150 A24 24 0 0 1 212 126" stroke="#F8F2EA" stroke-dasharray="3 3"/>
+                  <circle cx="106" cy="60" r="4" fill="#D6B477"/>
+                </svg>
+                <span class="placeholder-tag">SVG FLOOR PLAN &bull; AI ARCHITECT</span>
+              </div>
+              <span class="project-ribbon">Academic Project</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Academic Project</span>
+              <h3 class="project-title">AI Architect &ndash; House Layout &amp; Design Platform</h3>
+              <p class="project-desc">AI-based platform for customized house floor-plan generation. Developed responsive UI using HTML, CSS, and JavaScript. Implemented layout models and SVG-based floor-plan visualization. Contributed to UI, layout-generation logic, design components, and UX.</p>
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>SVG Visualization</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resume Project 2: Intelligent Personal Presence -->
+          <article class="project-card reveal delay-1" data-category="academic">
+            <div class="project-media">
+              <div class="project-placeholder art-iot" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="160" cy="90" r="14" fill="#D6B477"/>
+                  <circle cx="160" cy="90" r="32" stroke="#D6B477" stroke-opacity="0.7" stroke-width="1.5"/>
+                  <circle cx="160" cy="90" r="52" stroke="#B98B91" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+                  <rect x="64" y="68" width="38" height="44" rx="6" stroke="#F8F2EA" stroke-opacity="0.75"/>
+                  <rect x="218" y="68" width="38" height="44" rx="6" stroke="#F8F2EA" stroke-opacity="0.75"/>
+                </svg>
+                <span class="placeholder-tag">ESP32 + RFID &bull; PRIVACY IOT</span>
+              </div>
+              <span class="project-ribbon">Academic Project</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Academic Project</span>
+              <h3 class="project-title">Intelligent Personal Presence</h3>
+              <p class="project-desc">Privacy-aware faculty localization system using ESP32 and RFID checkpoints. Implemented RFID detection, checkpoint logic, hardware integration, and UI. Provided real-time verified building/floor presence without continuous tracking.</p>
+              <div class="project-stack">
+                <span>ESP32</span>
+                <span>RFID</span>
+                <span>IoT Sensors</span>
+                <span>Dashboard UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resume Project 3: Kids Connect -->
+          <article class="project-card reveal delay-2" data-category="academic">
+            <div class="project-media">
+              <div class="project-placeholder art-kidsconnect" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="52" y="36" width="94" height="108" rx="10" stroke="#D6B477" stroke-width="1.5"/>
+                  <rect x="174" y="36" width="94" height="108" rx="10" stroke="#F8F2EA" stroke-opacity="0.7" stroke-width="1.5"/>
+                  <path d="M146 90 H174" stroke="#D6B477" stroke-width="2" stroke-dasharray="4 3"/>
+                  <circle cx="99" cy="72" r="14" stroke="#B98B91" stroke-width="1.5"/>
+                  <circle cx="221" cy="72" r="14" stroke="#D6B477" stroke-width="1.5"/>
+                  <rect x="74" y="102" width="50" height="8" rx="4" fill="#D6B477" fill-opacity="0.7"/>
+                  <rect x="196" y="102" width="50" height="8" rx="4" fill="#F8F2EA" fill-opacity="0.6"/>
+                </svg>
+                <span class="placeholder-tag">PHP + MYSQL &bull; PARENT PORTAL</span>
+              </div>
+              <span class="project-ribbon">Academic Project</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Academic Project</span>
+              <h3 class="project-title">Kids Connect &ndash; School Activity Portal</h3>
+              <p class="project-desc">Developed a parent portal for sharing students&rsquo; school activities. Built frontend using HTML/CSS and backend using PHP. Integrated MySQL database and XAMPP. Implemented teacher uploads and parent viewing functionality.</p>
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>XAMPP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resume Project 4: OneLife -->
+          <article class="project-card reveal" data-category="academic">
+            <div class="project-media">
+              <div class="project-placeholder art-onelife" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="128" cy="86" r="36" stroke="#D6B477" stroke-width="1.6"/>
+                  <circle cx="192" cy="86" r="36" stroke="#B98B91" stroke-width="1.6"/>
+                  <circle cx="160" cy="86" r="6" fill="#F8F2EA"/>
+                  <rect x="86" y="136" width="148" height="8" rx="4" fill="#D6B477" fill-opacity="0.45"/>
+                </svg>
+                <span class="placeholder-tag">FULL-STACK &bull; DIGITAL FAMILY</span>
+              </div>
+              <span class="project-ribbon">Academic Project</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Academic Project</span>
+              <h3 class="project-title">OneLife &ndash; Digital Family</h3>
+              <p class="project-desc">Developed a digital family portal for parents and children living apart. Implemented sharing of school activities, photos, achievements, events, and schedules. Used HTML, CSS, JavaScript, PHP, MySQL, and XAMPP.</p>
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>XAMPP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resume Project 5: RailFlow -->
+          <article class="project-card reveal delay-1" data-category="hackathon">
+            <div class="project-media">
+              <div class="project-placeholder art-railflow" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M40 120 C90 120, 110 56, 165 56 C215 56, 230 112, 280 112" stroke="#D6B477" stroke-width="2"/>
+                  <path d="M40 92 H280" stroke="#B98B91" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+                  <circle cx="88" cy="100" r="6" fill="#F8F2EA"/>
+                  <circle cx="165" cy="56" r="7" fill="#D6B477"/>
+                  <circle cx="242" cy="104" r="6" fill="#F8F2EA"/>
+                </svg>
+                <span class="placeholder-tag">WHAT-IF SIMULATION &bull; RAILFLOW</span>
+              </div>
+              <span class="project-ribbon">Hackathon Project</span>
+            </div>
+            <div class="project-body">
+              <span class="project-type">Hackathon Project</span>
+              <h3 class="project-title">RailFlow</h3>
+              <p class="project-desc">Hackathon project for railway delay propagation and prediction. Detects affected trains/resources and calculates updated ETAs. Provides network visualization, What-If simulation, and optimized delay-reduction actions.</p>
+              <div class="project-stack">
+                <span>Network Visualization</span>
+                <span>ETA Prediction</span>
+                <span>What-If Simulation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION (Warm Ivory with Vertical Burgundy & Gold Timeline) -->
+    <section class="section section-ivory" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">05 / ACADEMIC MILESTONES</div>
+          <h2 class="section-title">Education</h2>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-year">2024 &ndash; 2028</span>
+                <span class="timeline-place">Madurai</span>
+              </div>
+              <h3 class="timeline-school">Thiagarajar College of Engineering</h3>
+              <p class="timeline-degree">B.Tech &mdash; Computer Science and Business Systems</p>
+              <div class="timeline-score">CGPA: <strong>7.65</strong></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal delay-1">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-year">2023 &ndash; 2024</span>
+                <span class="timeline-place">Madurai</span>
+              </div>
+              <h3 class="timeline-school">The TVS School</h3>
+              <p class="timeline-degree">Class XII (Higher Secondary)</p>
+              <div class="timeline-score">Percentage: <strong>80.33%</strong></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal delay-2">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-year">2021 &ndash; 2022</span>
+                <span class="timeline-place">Madurai</span>
+              </div>
+              <h3 class="timeline-school">Amrita Vidyalayam</h3>
+              <p class="timeline-degree">Class X (Secondary)</p>
+              <div class="timeline-score">Percentage: <strong>76.2%</strong></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & LEADERSHIP SECTION (Soft Beige) -->
+    <section class="section section-beige" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">06 / RECOGNITION &amp; CAMPUS ENGAGEMENT</div>
+          <h2 class="section-title">Certifications &amp; Leadership</h2>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="credential-panel reveal">
+            <div class="credential-head">
+              <span class="credential-kicker">VERIFIED CREDENTIALS</span>
+              <h3>Certifications</h3>
+            </div>
+            <ul class="credential-list">
+              <li>
+                <span class="list-diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>Infosys Spring Board</strong>
+                  <p>HTML, CSS, JavaScript</p>
+                </div>
+              </li>
+              <li>
+                <span class="list-diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>Skill Rack Certificates</strong>
+                  <p>C, C++, Java, Python, Data Structure</p>
+                </div>
+              </li>
+              <li>
+                <span class="list-diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>NPTEL Certificates</strong>
+                  <p>Certified academic coursework &amp; technical assessments</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="credential-panel credential-panel-burgundy reveal delay-1">
+            <div class="credential-head">
+              <span class="credential-kicker">INNOVATION &amp; COMMUNITY</span>
+              <h3>Leadership &amp; Activities</h3>
+            </div>
+            <ul class="credential-list">
+              <li>
+                <span class="list-diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>Hackathons &amp; Innovation</strong>
+                  <p>Participated in various Hackathons, collaborating on rapid problem-solving and system prototypes such as RailFlow.</p>
+                </div>
+              </li>
+              <li>
+                <span class="list-diamond" aria-hidden="true"></span>
+                <div>
+                  <strong>Department &amp; Club Events</strong>
+                  <p>Participated in various department and club events, supporting team coordination and campus technical culture.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (Full Deep Burgundy) -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-header reveal">
+          <div class="section-index gold-index">07 / CONNECT &amp; COLLABORATE</div>
+          <h2 class="contact-title">Let&rsquo;s Create Something Remarkable</h2>
+          <p class="contact-subtitle">
+            Open to front-end &amp; full-stack internships, collaborative hackathon builds, and creative web opportunities. Reach out directly or download my complete resume below.
+          </p>
+          <div class="gold-ornament"><span></span><i></i><span></span></div>
+        </div>
+
+        <div class="contact-cards-grid reveal delay-1">
+          <!-- Email -->
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <span class="contact-label">EMAIL</span>
+            <a href="mailto:jaliferous@gmail.com" class="contact-value">jaliferous@gmail.com</a>
+            <button type="button" class="copy-email-btn" id="copyEmailBtn" data-email="jaliferous@gmail.com">Copy Address</button>
+          </div>
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/jeyasri-s-067a7734b/" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <span class="contact-label">LINKEDIN</span>
+            <span class="contact-value">jeyasri-s-067a7734b</span>
+            <span class="contact-action">View Profile &rarr;</span>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/jeyasri-07" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </div>
+            <span class="contact-label">GITHUB</span>
+            <span class="contact-value">github.com/jeyasri-07</span>
+            <span class="contact-action">Explore Code &rarr;</span>
+          </a>
+
+          <!-- Phone & Resume -->
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+            </div>
+            <span class="contact-label">PHONE &amp; RESUME</span>
+            <a href="tel:6381564104" class="contact-value">+91 6381564104</a>
+            <a href="JEYASRI_S_Resume.pdf" download="JEYASRI_S_Resume.pdf" class="resume-download-pill">Download PDF Resume</a>
+          </div>
+        </div>
+
+        <div class="contact-cta-banner reveal delay-2">
+          <div class="cta-banner-text">
+            <h3>Prefer an offline copy?</h3>
+            <p>Download the official single-document PDF resume for Jeyasri S.</p>
+          </div>
+          <a href="JEYASRI_S_Resume.pdf" download="JEYASRI_S_Resume.pdf" class="btn btn-gold">
+            <span>DOWNLOAD RESUME (PDF)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-monogram">JEYASRI S</span>
+        <span class="footer-tagline">Student &bull; Front-End Developer &bull; Madurai, Tamil Nadu</span>
+      </div>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
